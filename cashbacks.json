@@ -1,5 +1,37 @@
 [
   {
+  "id": "penny_spendi_riprendi_buono_10_dicembre_2026",
+  "title": "Penny Spendi & Riprendi — Buono sconto 10 € con 30 € di spesa",
+  "image": "https://raw.githubusercontent.com/bociprovo/cashback-data/refs/heads/main/img/penny_spendi_riprendi.jpg",
+  "link": "https://www.penny.it/spendi-riprendi",
+  "dove_comprare": "Punti vendita Penny, presentando la PENNYCard. Il buono è valido solo nel punto vendita di emissione",
+  "articoli_coinvolti": "Spesa di almeno 30 € con PENNYCard. Anche i prodotti in promozione concorrono al raggiungimento della soglia minima",
+  "periodo_validita": "Emissione del buono dal 28/12/2026 al 31/12/2026. Utilizzo dal 02/01/2027 al 10/01/2027 su una spesa minima di 50 €",
+  "valore_rimborso": "Nota: non è un rimborso in denaro ma un buono sconto da 10 €, erogato sullo scontrino, massimo 1 buono a cliente e associato alla PENNYCard del cliente",
+  "modalita_rimborso": "Buono sconto da 10 € utilizzabile in un'unica soluzione su una spesa minima di 50 € dal 02/01/2027 al 10/01/2027. Non frazionabile, non convertibile in denaro, senza resto, non cumulabile con altri buoni sconto, personale e non cedibile",
+  "modalita_adesione": "Dal 28/12/2026 al 31/12/2026 effettuare una spesa di almeno 30 € presentando la PENNYCard e conservare lo scontrino con il buono. Utilizzare il buono dal 02/01/2027 al 10/01/2027 nello stesso punto vendita, su una spesa minima di 50 €, presentando la stessa PENNYCard",
+  "note": "Eventuali limitazioni di utilizzo sono indicate sullo scontrino. Termini verificati sulla pagina ufficiale Penny Spendi & Riprendi.",
+  "contatti": "Sito: https://www.penny.it/spendi-riprendi",
+  "categoria": "Cibo e bevande",
+  "tag": ["penny", "pennycard", "spendi e riprendi", "buono sconto", "buono spesa", "supermercato", "2026"]
+  },
+  {
+  "id": "pampers_acqua_sapone_dicembre_2026",
+  "title": "Pampers Acqua & Sapone — Rimborso fino a 20 € con 40 € di spesa",
+  "image": "https://raw.githubusercontent.com/bociprovo/cashback-data/refs/heads/main/img/pampers_acqua_sapone.jpg",
+  "link": "https://www.pampers.it/raccolta-punti-coccole/",
+  "dove_comprare": "Punti vendita fisici Acqua&Sapone in Italia, San Marino e Città del Vaticano e relativi e-commerce",
+  "articoli_coinvolti": "Pampers Pannolini Mutandino, Pampers Pannolini Tradizionali Apri e Chiudi e Pampers Salviette, tutti i formati e le taglie, per almeno 40 € in un unico documento d'acquisto parlante",
+  "periodo_validita": "Acquisti dal 21/12/2026 al 09/01/2027. Richiesta entro 15 giorni di calendario dall'acquisto",
+  "valore_rimborso": "Rimborso di 15 € con almeno 40 € di prodotti coinvolti, oppure 20 € se nell'acquisto è compreso almeno 1 Pampers Mutandino. Massimo 1 rimborso a persona e per IBAN",
+  "modalita_rimborso": "Bonifico su conto corrente SEPA o carta ricaricabile dotata di IBAN, entro 30 giorni lavorativi dalla richiesta dopo la verifica della documentazione",
+  "modalita_adesione": "Entro 15 giorni dall'acquisto, nell'app Coccole Pampers, caricare il Codice Coccole di una confezione acquistata e il documento d'acquisto parlante e completare la richiesta nella sezione dedicata all'iniziativa",
+  "note": "Partecipazione esclusivamente tramite app Coccole Pampers. La soglia di 40 € va raggiunta al netto di buoni, sconti e promozioni. Termini verificati sul regolamento ufficiale Fater pubblicato su pampers.it.",
+  "contatti": "Telefono: +39 085 90 99 999 dal lunedì al sabato dalle 9:00 alle 18:00 — Sito: https://www.pampers.it/servizio-consumatori — Regolamento: https://www.pampers.it/img/cashback-undicesima/tc-cashback-acqua-e-sapone.pdf",
+  "categoria": "Cura persona",
+  "tag": ["pampers", "acqua e sapone", "pannolini", "salviette", "mutandino", "coccole pampers", "cashback", "rimborso", "2026"]
+  },
+  {
   "id": "fabuloso_conad_cashback_2026",
   "title": "Cashback Fabuloso Conad — Compra 2 ammorbidenti, 1 rimborsato fino a 5,19 €",
   "image": "https://raw.githubusercontent.com/bociprovo/cashback-data/refs/heads/main/img/fabuloso_conad.jpg",
